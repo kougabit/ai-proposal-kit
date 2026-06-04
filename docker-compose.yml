@@ -1,0 +1,9 @@
+services:
+  ai-proposal-kit:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env.example
+    environment:
+      AI_PROVIDER: mock

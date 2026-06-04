@@ -1,0 +1,33 @@
+name: Bug report
+description: Report a reproducible problem in AI Proposal Kit.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the route, input data, provider mode, and expected behavior.
+      placeholder: |
+        1. Go to /generator
+        2. Click Demo proposal
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: AI provider
+      placeholder: mock / openai / local
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: OS, Node version, browser

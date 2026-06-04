@@ -1,0 +1,34 @@
+name: Feature request
+description: Suggest an improvement or new template.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What workflow or user pain would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the UI, prompt, template, provider, or exporter change.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Prompt
+        - Industry template
+        - Export
+        - Provider
+        - UI
+        - Documentation
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
